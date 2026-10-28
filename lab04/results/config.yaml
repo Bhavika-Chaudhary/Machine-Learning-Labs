@@ -1,0 +1,88 @@
+dataset:
+  name: UCI Adult via OpenML
+  openml_name: adult
+  version: 2
+random_seed: 42
+expected_raw_shape:
+- 48842
+- 15
+split:
+  test_size: 0.3
+  stratified: true
+  random_state: 42
+  performed_before_cleaning: true
+missing_marker: '?'
+imputation:
+  numeric: median
+  categorical: most_frequent
+  fit_on: training data only
+outlier_clipping:
+  quantiles:
+  - 0.01
+  - 0.99
+  fit_on: training data only
+duplicates:
+  policy: drop exact duplicates from training only
+  training_rows_removed: 24
+  test_set_deduplicated: false
+derived_features:
+  capital-net: capital-gain - capital-loss
+  hours-per-age: hours-per-week / (age - 16)
+label_quality:
+  conflicting_duplicate_feature_groups: 5
+  manual_audit_sample_size: 50
+  manual_audit_file: results/manual_audit_sample_50.csv
+  manual_audit_completed: false
+metrics:
+  without_derived_features:
+    accuracy: 0.8539548215382515
+    f1: 0.6601016518424396
+    classification_report:
+      '0':
+        precision: 0.8796257270504931
+        recall: 0.9361263120122006
+        f1-score: 0.9069969578444155
+        support: 11147.0
+      '1':
+        precision: 0.7448028673835125
+        recall: 0.5926982316029663
+        f1-score: 0.6601016518424396
+        support: 3506.0
+      accuracy: 0.8539548215382515
+      macro avg:
+        precision: 0.8122142972170028
+        recall: 0.7644122718075834
+        f1-score: 0.7835493048434276
+        support: 14653.0
+      weighted avg:
+        precision: 0.8473668758942497
+        recall: 0.8539548215382515
+        f1-score: 0.8479227107385036
+        support: 14653.0
+  with_derived_features:
+    accuracy: 0.857503582884051
+    f1: 0.6689917564996829
+    classification_report:
+      '0':
+        precision: 0.8822040334149017
+        recall: 0.937920516730959
+        f1-score: 0.9092094964779546
+        support: 11147.0
+      '1':
+        precision: 0.7530335474660956
+        recall: 0.6018254420992584
+        f1-score: 0.6689917564996829
+        support: 3506.0
+      accuracy: 0.857503582884051
+      macro avg:
+        precision: 0.8176187904404987
+        recall: 0.7698729794151087
+        f1-score: 0.7891006264888187
+        support: 14653.0
+      weighted avg:
+        precision: 0.8512976167264069
+        recall: 0.857503582884051
+        f1-score: 0.8517329799718589
+        support: 14653.0
+processed_training_file: results/processed_train.csv
+processed_training_sha256: 07d60b2f3e9a1accd6c21c2487878f87ada4b7139a60730d86b0c3c6b9b2699d

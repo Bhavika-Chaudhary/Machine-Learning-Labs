@@ -1,0 +1,108 @@
+{
+  "row_count": 48842,
+  "column_count": 15,
+  "expected_row_count": 48842,
+  "expected_column_count": 15,
+  "row_count_matches_expected": true,
+  "column_count_matches_expected": true,
+  "columns_match_expected": true,
+  "dtype_summary": {
+    "age": "int64",
+    "workclass": "category",
+    "fnlwgt": "int64",
+    "education": "category",
+    "education-num": "int64",
+    "marital-status": "category",
+    "occupation": "category",
+    "relationship": "category",
+    "race": "category",
+    "sex": "category",
+    "capital-gain": "int64",
+    "capital-loss": "int64",
+    "hours-per-week": "int64",
+    "native-country": "category",
+    "income": "category"
+  },
+  "null_counts": {
+    "age": 0,
+    "workclass": 2799,
+    "fnlwgt": 0,
+    "education": 0,
+    "education-num": 0,
+    "marital-status": 0,
+    "occupation": 2809,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "native-country": 857,
+    "income": 0
+  },
+  "question_mark_counts": {
+    "age": 0,
+    "workclass": 0,
+    "fnlwgt": 0,
+    "education": 0,
+    "education-num": 0,
+    "marital-status": 0,
+    "occupation": 0,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "native-country": 0,
+    "income": 0
+  },
+  "range_violations": {
+    "age": {
+      "minimum": 17.0,
+      "maximum": 90.0,
+      "allowed_range": [
+        17,
+        90
+      ],
+      "violation_count": 0,
+      "sample_row_indices": []
+    },
+    "hours-per-week": {
+      "minimum": 1.0,
+      "maximum": 99.0,
+      "allowed_range": [
+        1,
+        99
+      ],
+      "violation_count": 0,
+      "sample_row_indices": []
+    },
+    "capital-gain": {
+      "minimum": 0.0,
+      "maximum": 99999.0,
+      "allowed_range": [
+        0,
+        99999
+      ],
+      "violation_count": 0,
+      "sample_row_indices": []
+    },
+    "capital-loss": {
+      "minimum": 0.0,
+      "maximum": 4356.0,
+      "allowed_range": [
+        0,
+        4356
+      ],
+      "violation_count": 0,
+      "sample_row_indices": []
+    }
+  },
+  "exact_duplicate_rows": 52,
+  "income_values": [
+    "<=50K",
+    ">50K"
+  ],
+  "unexpected_income_labels": []
+}
