@@ -1,0 +1,6 @@
+Lab 5 - PyTorch Framework Analysis
+PyTorch version: 2.3.1+cpu
+Eager median: 0.0000739350 seconds
+Traced median: 0.0000473700 seconds
+Contiguous median: 0.0000732400 seconds
+Non-contiguous median: 0.0000683810 seconds
