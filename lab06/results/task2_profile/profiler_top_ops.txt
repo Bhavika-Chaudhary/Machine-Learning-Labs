@@ -1,0 +1,45 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                               backward         2.22%     221.378ms        48.07%        4.789s      11.136ms           430  
+                                                forward         2.19%     218.586ms        38.23%        3.809s       8.857ms           430  
+autograd::engine::evaluate_function: ConvolutionBack...         0.20%      19.579ms        27.67%        2.757s       3.205ms           860  
+                                   ConvolutionBackward0         0.08%       8.453ms        27.47%        2.737s       3.182ms           860  
+                             aten::convolution_backward        27.19%        2.708s        27.39%        2.728s       3.173ms           860  
+                                       aten::max_pool2d         0.05%       4.997ms        19.41%        1.933s       2.248ms           860  
+                          aten::max_pool2d_with_indices        19.36%        1.928s        19.36%        1.928s       2.242ms           860  
+                                           aten::conv2d         0.06%       6.143ms        11.67%        1.163s       1.352ms           860  
+                                      aten::convolution         0.23%      23.191ms        11.61%        1.157s       1.345ms           860  
+     autograd::engine::evaluate_function: ReluBackward0         0.13%      12.618ms        11.39%        1.135s       1.320ms           860  
+                                     aten::_convolution         0.15%      14.586ms        11.38%        1.133s       1.318ms           860  
+                                          ReluBackward0         0.10%      10.301ms        11.27%        1.122s       1.305ms           860  
+                               aten::mkldnn_convolution        11.08%        1.104s        11.23%        1.119s       1.301ms           860  
+                               aten::threshold_backward        11.16%        1.112s        11.16%        1.112s       1.293ms           860  
+                                         optimizer_step         2.36%     234.664ms         9.68%     964.651ms       2.243ms           430  
+                               Optimizer.step#Adam.step         2.70%     268.705ms         7.09%     706.694ms       1.643ms           430  
+                                           data_loading         1.46%     145.845ms         3.55%     353.924ms     823.079us           430  
+autograd::engine::evaluate_function: MaxPool2DWithIn...         0.14%      13.581ms         3.28%     326.322ms     379.444us           860  
+                          MaxPool2DWithIndicesBackward0         0.07%       6.710ms         3.14%     312.535ms     363.413us           860  
+                 aten::max_pool2d_with_indices_backward         1.79%     177.853ms         3.07%     306.031ms     355.850us           860  
+    autograd::engine::evaluate_function: AddmmBackward0         0.14%      13.478ms         2.41%     240.373ms     559.007us           430  
+                                             aten::relu         0.18%      17.668ms         2.31%     230.375ms     267.878us           860  
+                                        aten::clamp_min         2.14%     212.707ms         2.14%     212.707ms     247.334us           860  
+                                         AddmmBackward0         0.18%      17.683ms         2.12%     211.267ms     491.319us           430  
+enumerate(DataLoader)#_MultiProcessingDataLoaderIter...         2.01%     200.730ms         2.08%     207.591ms     482.770us           430  
+                                           aten::linear         0.04%       4.104ms         1.94%     193.121ms     449.119us           430  
+                                            aten::addmm         1.73%     172.733ms         1.82%     181.033ms     421.007us           430  
+                                               aten::mm         1.74%     173.626ms         1.74%     173.627ms     201.892us           860  
+                                               aten::to         0.27%      27.058ms         1.36%     135.598ms      10.511us         12900  
+                                            aten::zero_         0.04%       4.009ms         1.28%     127.832ms      99.095us          1290  
+                                            aten::fill_         1.28%     127.680ms         1.28%     127.680ms      59.386us          2150  
+                                         aten::_to_copy         0.66%      65.750ms         1.17%     116.874ms      10.067us         11610  
+                                             aten::add_         0.46%      45.769ms         1.06%     105.817ms      20.507us          5160  
+                                            aten::lerp_         1.05%     105.086ms         1.05%     105.086ms      40.731us          2580  
+                                              aten::div         0.44%      43.849ms         0.93%      92.281ms      26.826us          3440  
+                                             aten::mul_         0.27%      26.855ms         0.56%      55.315ms      21.440us          2580  
+                                            aten::copy_         0.45%      44.937ms         0.45%      44.937ms       3.732us         12040  
+                               aten::cross_entropy_loss         0.05%       4.612ms         0.42%      42.103ms      97.914us           430  
+                                         aten::addcdiv_         0.40%      40.287ms         0.40%      40.287ms      15.615us          2580  
+autograd::engine::evaluate_function: torch::autograd...         0.11%      10.741ms         0.40%      40.086ms      15.537us          2580  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 9.962s

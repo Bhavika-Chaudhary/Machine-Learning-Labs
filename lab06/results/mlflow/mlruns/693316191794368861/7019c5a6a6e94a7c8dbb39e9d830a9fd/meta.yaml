@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhavi/OneDrive/Desktop/Machine-Learning-Labs/lab06/results/mlflow/mlruns/693316191794368861/7019c5a6a6e94a7c8dbb39e9d830a9fd/artifacts
+end_time: 1795631586171
+entry_point_name: ''
+experiment_id: '693316191794368861'
+lifecycle_stage: active
+run_id: 7019c5a6a6e94a7c8dbb39e9d830a9fd
+run_name: adam-plateau
+run_uuid: 7019c5a6a6e94a7c8dbb39e9d830a9fd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795631281055
+status: 3
+tags: []
+user_id: bhavi

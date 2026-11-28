@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhavi/OneDrive/Desktop/Machine-Learning-Labs/lab06/results/mlflow/mlruns/628628291125544399/2276e1deb51a404f81a8e3181300398c/artifacts
+end_time: 1795648085016
+entry_point_name: ''
+experiment_id: '628628291125544399'
+lifecycle_stage: active
+run_id: 2276e1deb51a404f81a8e3181300398c
+run_name: accum-64x4
+run_uuid: 2276e1deb51a404f81a8e3181300398c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795634093858
+status: 3
+tags: []
+user_id: bhavi

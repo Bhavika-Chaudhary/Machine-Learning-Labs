@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhavi/OneDrive/Desktop/Machine-Learning-Labs/lab06/results/mlflow/mlruns/693316191794368861/ccfbc43c22c04eadbe30ebf00fa64eb6/artifacts
+end_time: 1795628704335
+entry_point_name: ''
+experiment_id: '693316191794368861'
+lifecycle_stage: active
+run_id: ccfbc43c22c04eadbe30ebf00fa64eb6
+run_name: sgd-plateau
+run_uuid: ccfbc43c22c04eadbe30ebf00fa64eb6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795627690690
+status: 3
+tags: []
+user_id: bhavi

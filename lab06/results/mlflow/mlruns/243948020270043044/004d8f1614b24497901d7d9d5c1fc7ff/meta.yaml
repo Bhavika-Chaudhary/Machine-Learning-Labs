@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhavi/OneDrive/Desktop/Machine-Learning-Labs/lab06/results/mlflow/mlruns/243948020270043044/004d8f1614b24497901d7d9d5c1fc7ff/artifacts
+end_time: 1795625665535
+entry_point_name: ''
+experiment_id: '243948020270043044'
+lifecycle_stage: active
+run_id: 004d8f1614b24497901d7d9d5c1fc7ff
+run_name: batch-size-study
+run_uuid: 004d8f1614b24497901d7d9d5c1fc7ff
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795623623231
+status: 3
+tags: []
+user_id: bhavi

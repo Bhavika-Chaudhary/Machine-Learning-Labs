@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhavi/OneDrive/Desktop/Machine-Learning-Labs/lab06/results/mlflow/mlruns/805984133695114564/734efb7b50f443f9b477dbad395fb52c/artifacts
+end_time: 1795652753518
+entry_point_name: ''
+experiment_id: '805984133695114564'
+lifecycle_stage: active
+run_id: 734efb7b50f443f9b477dbad395fb52c
+run_name: resume-reference
+run_uuid: 734efb7b50f443f9b477dbad395fb52c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795652511337
+status: 3
+tags: []
+user_id: bhavi

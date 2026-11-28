@@ -1,0 +1,68 @@
+experiment_name: lab6
+run_name: baseline
+seed: 42
+deterministic: true
+device: auto
+data:
+  root: ../data
+  augment: false
+  val_size: 5000
+  split_seed: 42
+  train_subset: null
+  num_workers: 2
+  pin_memory: true
+  persistent_workers: false
+model:
+  name: CNN
+train:
+  epochs: 5
+  batch_size: 256
+  grad_accum_steps: 1
+  optimizer: adam
+  lr: 0.001
+  momentum: 0.9
+  weight_decay: 0.0005
+  adam_weight_decay: 0.0
+  scheduler: none
+  step_size: 4
+  gamma: 0.1
+  plateau_factor: 0.1
+  plateau_patience: 1
+  stop_after_epoch: null
+checkpoint:
+  dir: checkpoints
+mlflow:
+  dir: results/mlflow
+  log_checkpoints: false
+studies:
+  warmup_steps: 20
+  profile_export_trace: false
+  workers:
+  - 0
+  - 1
+  - 2
+  - 4
+  - 8
+  workers_epochs: 5
+  batch_sizes:
+  - 32
+  - 64
+  - 128
+  - 256
+  - 512
+  batch_epochs: 5
+  batch_scale_lr: false
+  optimizers:
+  - sgd
+  - adam
+  schedulers:
+  - step
+  - cosine
+  - plateau
+  sched_epochs: 10
+  adam_lr: 0.001
+  sgd_lr: 0.01
+  accum_epochs: 5
+  accum_include_plain64: true
+  resume_interrupt_epoch: 3
+  resume_total_epochs: 8

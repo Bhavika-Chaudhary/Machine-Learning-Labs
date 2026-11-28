@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhavi/OneDrive/Desktop/Machine-Learning-Labs/lab06/results/mlflow/mlruns/693316191794368861/29c0de861bd14f5e99dbb8ba38ed1798/artifacts
+end_time: 1795627690375
+entry_point_name: ''
+experiment_id: '693316191794368861'
+lifecycle_stage: active
+run_id: 29c0de861bd14f5e99dbb8ba38ed1798
+run_name: sgd-cosine
+run_uuid: 29c0de861bd14f5e99dbb8ba38ed1798
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795626804136
+status: 3
+tags: []
+user_id: bhavi
