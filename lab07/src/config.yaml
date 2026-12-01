@@ -1,0 +1,48 @@
+seed: 42
+
+data:
+  root: ../data
+  val_size: 5000
+  train_subset: null
+  batch_size: 128
+  num_workers: 0
+
+baseline:
+  channels: [32, 64, 128, 128]
+  hidden: 128
+  dropout: 0.3
+  epochs: 10
+  lr: 0.001
+
+student:
+  channels: [16, 32, 64]
+  hidden: 24
+  dropout: 0.1
+  epochs: 10
+  lr: 0.001
+
+pruning:
+  sparsities: [0.0, 0.25, 0.5, 0.75, 0.9, 0.95]
+  filter_fractions: [0.1, 0.25, 0.5]
+  finetune_epochs: 3
+  finetune_lr: 0.0005
+
+distillation:
+  temperature: 4.0
+  alpha: 0.5
+
+latency:
+  warmup: 10
+  single_repeats: 100
+  batch_size: 128
+  batch_repeats: 20
+
+energy:
+  country: LTU
+  fallback_cpu_watts: 45
+  inference_passes: 3
+
+summary:
+  global_sparsity: 0.9
+  layer_sparsity: 0.9
+  filter_fraction: 0.5

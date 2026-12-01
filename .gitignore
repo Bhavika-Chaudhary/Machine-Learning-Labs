@@ -11,3 +11,5 @@ lab06/checkpoints/
 
 # large profiler trace (only made if profile_export_trace: true)
 lab06/results/task2_profile/trace.json
+
+lab07/models/

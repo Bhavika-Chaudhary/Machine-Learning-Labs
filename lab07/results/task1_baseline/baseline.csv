@@ -1,0 +1,2 @@
+model,channels,hidden,params,test_acc,best_val_acc,epochs,train_images,train_time_s,train_energy_wh,energy_method,size_dense_kb,size_sparse_coo_kb,size_gzip_kb,latency_b1_ms,latency_b128_ms,macs_dense,macs_effective
+baseline,32-64-128-128,128,1044490,0.9164,0.9264,10,550000,1502.7663174000045,20.206039392335764,codecarbon,4084.158203125,24147.0390625,3793.958984375,5.928849990596063,90.9966000035638,15480576,15480576
