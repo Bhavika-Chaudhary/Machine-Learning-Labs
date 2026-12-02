@@ -1,0 +1,38 @@
+seed: 42
+
+data:
+  root: ../data
+
+model:
+  path: ../lab07/models/baseline.pt
+
+protocol:
+  warmup: 10
+  repetitions: 100
+
+throughput:
+  batch_sizes: [1, 2, 4, 8, 16, 32, 64, 128]
+  stop_gain: 0.10
+
+threads:
+  counts: [1, 2, 4, 8, max]
+  batch_sizes: [1, 64]
+
+roofline:
+  matmul_sizes: [128, 256, 512, 1024, 2048]
+  add_sizes: [65536, 1048576, 8388608, 33554432]
+  cpu_name: Intel Core 5 210H (4 P-cores Golden Cove + 4 E-cores Gracemont)
+  peak_gflops: 844.8
+  peak_gflops_note: "4 P x 32 FP32 FLOP/cycle x 4.8 GHz + 4 E x 16 FP32 FLOP/cycle x 3.6 GHz (AVX2 FMA, theoretical)"
+  peak_bandwidth_gbs: 76.8
+  peak_bandwidth_note: "16 GB LPDDR5-4800, 128-bit bus: 4800 MT/s x 16 B (38.4 GB/s if only a 64-bit bus is used)"
+
+energy:
+  country: LTU
+  train_epochs: 1
+  train_batch_size: 128
+  inference_passes: 5
+
+comparison:
+  rounds: 5
+  batch_sizes: [1, 128]
