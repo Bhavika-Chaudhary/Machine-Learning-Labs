@@ -1,0 +1,34 @@
+seed: 42
+
+data:
+  root: ../data
+  val_size: 5000
+  batch_size: 256
+
+models:
+  dir: ../lab07/models
+  baseline: baseline
+  pruned: structured_0.50
+  pruned_unstructured: global_0.90
+  distilled: student_distilled
+
+backend: auto
+
+manual_quant:
+  tensors: [fc1.weight, features.8.weight]
+  bits: [8, 4, 2]
+
+calibration:
+  images: 500
+  batch_size: 50
+
+latency:
+  warmup: 10
+  single_repeats: 100
+  batch_size: 128
+  batch_repeats: 20
+
+onnx:
+  opset: 17
+  tolerance: 0.0001
+  check_images: 1000

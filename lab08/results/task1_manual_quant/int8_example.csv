@@ -1,0 +1,2 @@
+tensor,max_abs_w,scale = max_abs_w / 127,int8_min,int8_max,first_weight,first_weight_int8,first_weight_restored
+fc1.weight,0.4435642957687378,0.003492632182314992,-118,127,0.017631663009524345,5,0.017463160678744316

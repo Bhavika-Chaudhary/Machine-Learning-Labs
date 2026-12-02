@@ -1,0 +1,5 @@
+calibration_data,test_acc,change_vs_fp32
+500 random training images,0.9142,-0.0021999999999999797
+500 images of one class (T-shirt/top),0.9146,-0.0018000000000000238
+500 random-noise images,0.915,-0.0013999999999999568
+500 blank (all-black) images,0.8123,-0.10409999999999997

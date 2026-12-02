@@ -1,0 +1,3 @@
+variant,test_acc,size_kb,latency_b1_ms,latency_b128_ms,backend,quantized_layers
+baseline_fp32,0.9164,4084.517578125,2.8526500100269914,106.44375000265427,fbgemm,none
+baseline_dynamic_int8,0.9162,1730.248046875,3.1438999867532402,101.6403999819886,fbgemm,"fc1, fc2 (nn.Linear)"
