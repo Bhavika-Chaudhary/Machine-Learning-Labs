@@ -59,7 +59,6 @@ Structure follows the benchmark components of Reddi §12.4: problem definition, 
 - All other apps closed
 - No other script running
 
-Each script saves `environment.json` (CPU load before the run, plugged in or not, number of processes) as a check.
 
 **Automatic check:** each script saves `environment.json` (CPU, frequency, plugged in or not, CPU load just before the run, number of processes, thread count). It prints a warning if the laptop is on battery or the CPU is already more than 20 % busy.
 
