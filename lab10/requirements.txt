@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn>=0.29
+torch>=2.2
+torchvision>=0.17
+onnxruntime>=1.17
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+pytest>=8.0
+httpx>=0.27
+locust>=2.24
